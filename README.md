@@ -79,7 +79,6 @@ $19 USD per QuickBooks company per month, with unlimited team members. You bring
 - [How the MCP server works](https://ledgerhand.com/quickbooks-mcp)
 - [LedgerHand compared with Intuit's plugins and MCP server](https://ledgerhand.com/compare/ledgerhand-vs-intuit-quickbooks-mcp)
 - [A first request for each assistant](https://ledgerhand.com/quickbooks-ai-assistants)
-- [QuickBooks Online guides](https://ledgerhand.com/llms.txt)
 - [Security](https://ledgerhand.com/security)
 
 Questions or problems? Email [support@ledgerhand.com](mailto:support@ledgerhand.com).
