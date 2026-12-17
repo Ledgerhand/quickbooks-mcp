@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ledgerhand/quickbooks",
+  "title": "LedgerHand",
+  "description": "Read and update QuickBooks Online records and run reports from any AI assistant. Paid plan.",
+  "version": "1.0.1",
+  "websiteUrl": "https://ledgerhand.com",
+  "icons": [
+    {
+      "src": "https://ledgerhand.com/brand/ledger-hand-mark.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ledgerhand.com/mcp"
+    }
+  ]
+}
